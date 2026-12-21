@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.webp binary
+assets/katex/** linguist-vendored
+.gitattributes export-ignore
+.gitignore export-ignore
+scripts export-ignore

@@ -1,0 +1,39 @@
+# Local tools and previews
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log
+*.swp
+node_modules/
+_site/
+tmp/
+playwright-report/
+test-results/
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+key.txt
+auth.json
+credentials.local.json
+*.csv
+*.docm
+*.gds
+*.cache
+*.bak
+*.sqlite
+*.har
+
+# Original course materials and archives
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.zip
+*.rar
+*.7z
