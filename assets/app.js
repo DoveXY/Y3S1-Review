@@ -182,7 +182,7 @@ function article(kind,obj){
  ${crumb(kind,labels[kind],group?group.name:obj.name)}
  <div><button type="button" class="icon-btn" title="课件与考纲" aria-label="课件与考纲" data-action="resources" ${isL?'data-lesson="'+id+'"':""}>${icon("file",18)}</button>${saveBtn()}<button class="icon-btn" title="打印本页" aria-label="打印本页" data-action="print">${icon("print",18)}</button></div>
  </div>
- <div class="article-head"><small>${isL?course.unit:isE?"题型":refName.slice(0,2)} ${pad(id)}<span> / </span>${obj.en}</small>
+ <div class="article-head"><small>${isL?course.unit:isE?"题型":refName.slice(0,2)} ${pad(id)}<span class="method"><span> / </span>${obj.en}</span></small>
  <h1>${obj.name}</h1><p class="lead">${inline(obj.lead)}</p>${prompt.length?`<div class="lead">${blocks(prompt)}</div>`:""}${isE?'<div class="links">'+linkSubject+'</div>':""}</div>
  ${isL?`<details class="lesson-toc"><summary>${icon("list",17)} 本讲目录 ${icon("down",16)}</summary><nav aria-label="本讲目录">${toc(obj,kind)}</nav></details>`:""}
  ${figures.length||(isE&&obj.refs)?`<div class="problem-stem">${blocks(figures)}${obj.refs?`<small>${esc(obj.refs)}</small>`:""}</div>`:""}
@@ -343,6 +343,7 @@ function setReveal(){
  const open=!$("#explanation").hidden;
  b.innerHTML=icon(open?"down":"next",16)+(open?"收起解答，先自己做":"展开分步解答");
  b.setAttribute("aria-expanded",open);$(".toc").hidden=!open;
+ $(".article-head .method").hidden=!open;
  const print=$('[data-action="print"]');
  print.title=open?"打印题目与解答":"仅打印题目";
  print.setAttribute("aria-label",print.title);

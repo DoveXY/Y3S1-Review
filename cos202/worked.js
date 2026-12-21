@@ -2,7 +2,6 @@
 example(String.raw`
 3¦移位脉冲列的级数与滤波输出¦把宽度、中心位置和周期分别写进系数¦自编题 · L06 pp. 15–28 · L07 pp. 26–30 · L23 pp. 14–19¦6,7,8
 周期为 $4\,\mathrm s$ 的连续信号，在每个周期 $4m\le t<4m+1$ 内为 2，其余为 0，$m$ 取整数。求复指数傅里叶级数系数、平均功率，以及通过单位增益理想低通 $|\omega|\le3\pi/4$ 后的输出。
-~task-train
 #把单个脉冲移回原点
 基波角频率为 $\omega_0=2\pi/4=\pi/2$。脉冲宽度 1，中心在 $1/2$。把积分变量改成 $\tau=t-1/2$，可把时移贡献提到积分号外。
 =a_k=\frac14\int_0^1 2e^{-jk\omega_0t}\,dt=\frac12 e^{-jk\pi/4}\operatorname{sinc}\left(\frac{k\pi}4\right)
@@ -13,6 +12,7 @@ example(String.raw`
 #按谐波频率筛选
 通带只保留 $k=0,\pm1$。$a_1=(\sqrt2/\pi)e^{-j\pi/4}$，$a_{-1}=a_1^*$。将正负两条谱线合成一个实余弦。
 =y(t)=\frac12+\frac{2\sqrt2}{\pi}\cos\left(\frac{\pi t}{2}-\frac\pi4\right)
+~task-train
 >脉冲若平移，系数的相位随之改变，模和平均功率不变。输出峰值仍应对准脉冲中心。
 `);
 

@@ -29,6 +29,7 @@ function loadPage(file, key) {
   // Execute the data and rendering scripts in page order. Browser entry points
   // are syntax-checked only. Each course has its own global declarations.
   for (const [, src] of html.matchAll(/\b(?:src|href)="([^"#]+)"/g)) {
+    if (file==='index.html' && /^https:\/\/github\.com\/DoveXY\/Y3S1-Review(?:\/releases\/download\/v[0-9.]+\/Y3S1-Review-(?:print|offline)\.zip)?$/.test(src)) continue;
     include(src);
     if (!src.endsWith('.js')) continue;
     const script = new Script(read(src), { filename: src });
@@ -91,6 +92,10 @@ function checkCourse(key, page) {
       assert(item.name && item.sections.length, route);
       if (kind === 'exam') {
         assert(course.questionBands[course.band(item)], `${route} has no topic filter`);
+        for (const line of item.intro.filter(s => s.startsWith('~'))) {
+          const lab = labs[line.slice(1)];
+          assert(lab && !lab.controls.length, route+' has an interactive answer in its prompt');
+        }
         for (const id of item.tags.split(',')) assert(lessons[id], `${route} → ${id}`);
       }
       for (const [, type, id, section] of item.body.matchAll(/\]\(#(\w+)\/([\w-]+)(?:\/s(\d+))?\)/g)) {

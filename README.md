@@ -1,8 +1,8 @@
 # Y3S1 Review · 2026–27 第一学期
 
-**[打开全部课程](https://dovexy.github.io/Y3S1-Review/)**　·　[考前自测](https://dovexy.github.io/Y3S1-Review/practice.html)　·　[错题回练](https://dovexy.github.io/Y3S1-Review/practice.html#wrong)　·　[备份进度](https://dovexy.github.io/Y3S1-Review/practice.html#data)　·　[下载离线版](https://github.com/DoveXY/Y3S1-Review/archive/refs/heads/main.zip)
+**[打开全部课程](https://dovexy.github.io/Y3S1-Review/)**　·　[考前自测](https://dovexy.github.io/Y3S1-Review/practice.html)　·　[错题回练](https://dovexy.github.io/Y3S1-Review/practice.html#wrong)　·　[备份进度](https://dovexy.github.io/Y3S1-Review/practice.html#data)　·　[下载离线版](https://github.com/DoveXY/Y3S1-Review/releases/download/v1.0.0/Y3S1-Review-offline.zip)　·　[下载笔试 PDF](https://github.com/DoveXY/Y3S1-Review/releases/download/v1.0.0/Y3S1-Review-print.zip)
 
-五门课的中文期末复习笔记。每讲包含推导、图解和随堂题。桌面或手机浏览器都能直接使用。离线版先解压，再打开文件夹中的 `index.html`。公式、字体和互动图示都放在本地。
+五门课的中文期末复习笔记。每讲包含推导、图解和随堂题。桌面或手机浏览器都能直接使用。离线版先解压，再打开文件夹中的 `index.html`。公式、字体和互动图示都放在本地。笔试 PDF 包按科目分目录，每套包含独立的题目版与含分步解答版。
 
 | 课程 | 讲次 | 交互演示 | 自测题 | 题型精讲 | 笔试套练 | 速查 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

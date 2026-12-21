@@ -659,7 +659,10 @@ dialog::backdrop{background:#061a2180;backdrop-filter:blur(4px)}
 .catalog-intro{padding:clamp(36px,6vw,76px) 0 27px}
 .catalog-intro small{font:650 14px var(--mono);letter-spacing:.09em;color:var(--accent)}
 .catalog-intro h1{font-size:clamp(29px,3vw,38px);margin-top:7px}
-#courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:68px}
+#courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:30px}
+.catalog-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding-block:4px 34px;color:var(--muted);font-size:13px}
+.catalog-foot a{padding:12px clamp(9px,2vw,20px)}
+.catalog-foot a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .course-card{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:20px;overflow:hidden;background:var(--paper);box-shadow:var(--shadow)}
 .course-card[data-class=eee211]{--accent:var(--blue);--curve:var(--blue)}
 .cover{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:31px 6%;position:relative;isolation:isolate;overflow:hidden;color:white;background:radial-gradient(ellipse at 65% 105%,#105859,transparent 68%),linear-gradient(115deg,#073435,#0e2840);--highlight:#8df5cd}
@@ -774,7 +777,9 @@ dialog::backdrop{background:#061a2180;backdrop-filter:blur(4px)}
 .paper-item h2{font-size:21px;line-height:1.5}
 .paper-item .stage{align-self:baseline}
 .paper-prompt{margin-bottom:16px}
-.paper-prompt .lab .guide{display:none}
+.paper-prompt .lab .guide,article:has(#explanation[hidden]) .problem-stem .guide{display:none}
+.article-head>small .method{padding:0;color:inherit}
+.article-head>small .method[hidden]{display:none}
 .written-solution{background:var(--paper);border-radius:12px;border:1px solid var(--rule)}
 .written-solution summary{cursor:pointer;list-style:none;padding:11px 16px;color:var(--accent);font-size:14px;font-weight:580;min-height:44px}
 .written-solution summary::-webkit-details-marker{display:none}
